@@ -4,7 +4,7 @@ pipeline {
     environment {
         DOCKERHUB_CREDS = credentials('dockerhub-creds')
         DOCKERHUB_USERNAME = 'kattolisuresh'
-        EC2_IP = '3.86.46.15'
+        EC2_IP = '54.147.255.210'
     }
 
     stages {
